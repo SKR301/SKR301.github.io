@@ -13,7 +13,7 @@
 ## [PERMISSIONS]
 
 - Do not inspect local files or folders for profile content unless the user explicitly requests it.
-- The user authorizes the résumé at `/home/skr/Documents/Interview/Res/SauravKumar_Resume_SoftwareEngineer_C++.pdf` as a downloadable site asset. When asked to update career content, inspect only its professional summary and Cadence/Accenture role titles and dates; do not extract other personal information.
+- The user authorizes `assets/SauravKumar_Resume_SoftwareEngineer_C++.pdf` as a downloadable site asset. When asked to update career content, inspect only its professional summary and Cadence/Accenture role titles and dates; do not extract other personal information.
 
 ## [PROJECT SCOPE]
 
