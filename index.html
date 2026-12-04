@@ -6,6 +6,13 @@
   <meta name="theme-color" content="#f4ede1">
   <meta name="description" content="Saurav Kumar — software engineer with 5+ years of experience in C++ development, Python automation, and R&D software engineering.">
   <title>Saurav Kumar — C++ Developer</title>
+  <script>
+    try {
+      if (localStorage.getItem('site-theme') === 'dark') {
+        document.documentElement.dataset.theme = 'dark';
+      }
+    } catch {}
+  </script>
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
@@ -20,6 +27,10 @@
         <span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
       </button>
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Dark mode">
+          <svg class="theme-toggle-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M16.7 12.8A7.2 7.2 0 0 1 7.2 3.3 7.2 7.2 0 1 0 16.7 12.8Z"/></svg>
+          <span>Dark mode</span>
+        </button>
         <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>

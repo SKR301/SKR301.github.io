@@ -1,5 +1,29 @@
 document.documentElement.classList.add('js');
 
+const themeToggle = document.querySelector('.theme-toggle');
+const themeToggleLabel = themeToggle?.querySelector('span');
+const themeColor = document.querySelector('meta[name="theme-color"]');
+
+if (themeToggle) {
+  const setTheme = (dark, persist = true) => {
+    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    themeToggle.setAttribute('aria-pressed', String(dark));
+    themeToggle.setAttribute('aria-label', dark ? 'Light mode' : 'Dark mode');
+    if (themeToggleLabel) themeToggleLabel.textContent = dark ? 'Light mode' : 'Dark mode';
+    if (themeColor) themeColor.content = dark ? '#211b16' : '#f4ede1';
+    if (persist) {
+      try {
+        localStorage.setItem('site-theme', dark ? 'dark' : 'light');
+      } catch {}
+    }
+  };
+
+  setTheme(document.documentElement.dataset.theme === 'dark', false);
+  themeToggle.addEventListener('click', () => {
+    setTheme(document.documentElement.dataset.theme !== 'dark');
+  });
+}
+
 const menuButton = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('#site-nav');
 

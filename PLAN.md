@@ -14,6 +14,7 @@ Create a basic personal website that helps recruiters see the owner as a profess
 - Show GitHub and Gmail contact links. Do not include LinkedIn.
 - Keep a GitHub projects showcase placeholder for now; add selected repositories later.
 - Keep page content focused on the introduction and skills, experience, project placeholder, résumé, and contact; avoid a redundant standalone biography section.
+- Provide a persistent dark-mode toggle in the main navigation.
 
 ## Technical direction
 
