@@ -1,19 +1,22 @@
 # Personal Website Plan
 
 ## [GOAL]
-Create a basic personal website that helps recruiters see the owner as a professional C++ developer.
+Create a professional portfolio that helps recruiters understand the owner's C++ experience while giving the general public a way to explore selected work, personal writing, and freelance contact information.
 
 
 ## [APPROVED SCOPE]
-- A simple, responsive, one-page career portfolio.
+- A simple, responsive portfolio with the career portfolio on Home and separate Blogs and Work with me destinations.
 - Present 5+ years of C++ development experience, with roles at Cadence Design Systems and Accenture, including role titles and tenure.
 - Highlight C++, Python, automation, and AI-assisted development.
 - Use the résumé's professional summary as the source for the short career introduction, without naming companies in that introduction.
 - Include a downloadable résumé at `assets/SauravKumar_Resume_SoftwareEngineer_C++.pdf`.
 - Show GitHub and Gmail contact links. Do not include LinkedIn.
-- Keep a GitHub projects showcase placeholder for now; add selected repositories later.
-- Keep page content focused on the introduction and skills, experience, project placeholder, résumé, and contact; avoid a redundant standalone biography section.
-- Provide a persistent dark-mode toggle in the main navigation.
+- Use `Home`, `Blogs`, and `Work with me` as the main navigation links, with a persistent dark-mode toggle.
+- Replace the project placeholder with hand-picked GitHub repositories approved by the owner. Detailed project pages are future work.
+- Keep the Home page focused on the introduction and skills, experience, selected projects, résumé, and contact; avoid a redundant standalone biography section.
+- Add a separate Blogs page with entries sorted newest first. Each entry expands inline in a collapsible list. The owner may publish any kind of writing; do not invent or seed posts.
+- Add a modest Work with me placeholder page with a brief coming-soon message and the existing Gmail link. A fuller freelance-services description may be added later. Rates, availability, and contract details are undecided and must not be published without approval.
+- Add a desktop-only C++ bug-fix puzzle beside the introduction. Use a simple text editor and check intended fixes locally in the browser, allowing harmless formatting changes. Incorrect answers remain editable and provide a hint; visitors can skip. After a correct answer, select a random puzzle without repeating until the pool is exhausted. Hide the puzzle on narrow/mobile layouts.
 
 
 ## [CODING STANDARDS]
@@ -22,10 +25,14 @@ Create a basic personal website that helps recruiters see the owner as a profess
 
 
 ## [ACCEPTANCE CRITERIA]
-- Recruiters can quickly understand the owner's C++ focus, experience, and skills.
-- The page is readable on desktop and mobile.
+- Recruiters can quickly understand the owner's C++ focus, experience, and skills; the general public can also explore writing and work.
+- Home, Blogs, and Work with me are easy to find in the main navigation.
+- The portfolio and blog are readable on desktop and mobile; the puzzle appears only at desktop widths.
 - The résumé is downloadable, and the contact links are visible.
-- The project showcase is clearly a placeholder until repositories are selected.
+- Selected repository links use owner-approved projects and descriptions.
+- Blog entries are newest first and can be expanded and collapsed inline.
+- The Work with me placeholder gives visitors a clear email path without publishing undecided rates or terms.
+- Puzzle submissions are checked locally and do not invoke a compiler or send visitor code elsewhere.
 - Career claims use only user-provided or user-approved details.
 
 
@@ -33,9 +40,17 @@ Create a basic personal website that helps recruiters see the owner as a profess
 ### [IN PROGRESS]
 
 ### [PENDING]
-1. Add projects to the website.
-2. Make website more interactive.
-3. Fetch more from github repo issues sections.
+1. [#2 Show selected GitHub repositories on the home page](https://github.com/SKR301/SKR301.github.io/issues/2)
+2. [#3 Add a separate Blogs page with expandable entries](https://github.com/SKR301/SKR301.github.io/issues/3)
+3. [#4 Add a desktop C++ fix-the-bug puzzle](https://github.com/SKR301/SKR301.github.io/issues/4)
+4. [#5 Add a Work with me navigation link and placeholder page](https://github.com/SKR301/SKR301.github.io/issues/5)
+
+### [DEFERRED]
+- [#1 Add an interactable pet](https://github.com/SKR301/SKR301.github.io/issues/1) — future idea; do not implement now.
+- Detailed pages for selected projects, a proper C++ IDE/compiler, and full Services content are future work. Decide rates and contract details only with the owner's approval.
+
+### [ISSUE REVIEW]
+- The request to inspect the website repository's existing issues was completed; the existing pet issue was noted. Do not inspect other repositories' issue sections or add an issue feed to the site unless the user asks.
 
 
 ## [HANDSOFF]
