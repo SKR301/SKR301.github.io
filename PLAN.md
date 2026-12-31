@@ -42,8 +42,10 @@ Create a professional portfolio that helps recruiters understand the owner's C++
 ### [PENDING]
 1. [#2 Show selected GitHub repositories on the home page](https://github.com/SKR301/SKR301.github.io/issues/2)
 2. [#3 Add a separate Blogs page with expandable entries](https://github.com/SKR301/SKR301.github.io/issues/3)
-3. [#4 Add a desktop C++ fix-the-bug puzzle](https://github.com/SKR301/SKR301.github.io/issues/4)
-4. [#5 Add a Work with me navigation link and placeholder page](https://github.com/SKR301/SKR301.github.io/issues/5)
+3. [#5 Add a Work with me navigation link and placeholder page](https://github.com/SKR301/SKR301.github.io/issues/5)
+
+### [COMPLETED]
+1. [#4 Add a desktop C++ fix-the-bug puzzle](https://github.com/SKR301/SKR301.github.io/issues/4) — implemented a desktop-only, always-dark, locally validated three-puzzle set in `puzzles.js`, with hover hints and one Continue control.
 
 ### [DEFERRED]
 - [#1 Add an interactable pet](https://github.com/SKR301/SKR301.github.io/issues/1) — future idea; do not implement now.
