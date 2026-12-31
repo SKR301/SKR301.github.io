@@ -85,7 +85,6 @@ if (reduceMotion || !('IntersectionObserver' in window)) {
 const puzzleElement = document.querySelector('.cpp-puzzle');
 
 if (puzzleElement && Array.isArray(window.CPP_PUZZLES)) {
-  const puzzleDescription = document.querySelector('#puzzle-description');
   const puzzleEditor = document.querySelector('#puzzle-editor');
   const puzzleHint = document.querySelector('#puzzle-hint');
   const puzzleFeedback = document.querySelector('#puzzle-feedback');
@@ -134,7 +133,6 @@ if (puzzleElement && Array.isArray(window.CPP_PUZZLES)) {
     currentPuzzle = remaining.splice(index, 1)[0];
     shownInBatch += 1;
 
-    puzzleDescription.textContent = currentPuzzle.description;
     puzzleEditor.value = currentPuzzle.code;
     puzzleHint.textContent = currentPuzzle.hint;
     puzzleFeedback.textContent = '';
