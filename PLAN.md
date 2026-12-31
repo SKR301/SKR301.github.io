@@ -46,6 +46,7 @@ Create a professional portfolio that helps recruiters understand the owner's C++
 1. [#3 Add a separate Blogs page with expandable entries](https://github.com/SKR301/SKR301.github.io/issues/3) — implemented `blogs.html` with an accessible demo details entry and responsive shared site styling.
 2. [#5 Add a Work with me navigation link and placeholder page](https://github.com/SKR301/SKR301.github.io/issues/5) — implemented `work-with-me.html` with project-idea copy and a prefilled Gmail inquiry action.
 3. [#4 Add a desktop C++ fix-the-bug puzzle](https://github.com/SKR301/SKR301.github.io/issues/4) — implemented a desktop-only, locally validated puzzle set.
+4. [#7 Show work achievements as a carousel](https://github.com/SKR301/SKR301.github.io/issues/7) — implemented three compact achievement cards under each Cadence and Accenture experience row using native horizontal scrolling and snap behavior.
 
 ### [DEFERRED]
 - [#1 Add an interactable pet](https://github.com/SKR301/SKR301.github.io/issues/1) — future idea; do not implement now.
