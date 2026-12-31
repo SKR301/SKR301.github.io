@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4ede1">
+  <meta name="description" content="Blogs and notes by Saurav Kumar.">
+  <title>Blogs — Saurav Kumar</title>
+  <script>
+    try {
+      if (localStorage.getItem('site-theme') === 'dark') {
+        document.documentElement.dataset.theme = 'dark';
+      }
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js?v=20261231" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="index.html" aria-label="Saurav Kumar, home">SKr<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-toggle-label">Menu</span>
+        <span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Dark mode">
+          <svg class="theme-toggle-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M16.7 12.8A7.2 7.2 0 0 1 7.2 3.3 7.2 7.2 0 1 0 16.7 12.8Z"/></svg>
+          <span>Dark mode</span>
+        </button>
+        <a href="index.html">Home</a>
+        <a href="blogs.html" aria-current="page">Blogs</a>
+        <a href="work-with-me.html">Work with me</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-section section-space" aria-labelledby="page-title">
+      <div class="container reveal">
+        <p class="eyebrow">Writing</p>
+        <h1 class="page-title" id="page-title">Blogs</h1>
+
+        <div class="blog-list">
+          <details class="blog-entry">
+            <summary>
+              <span>
+                <span class="blog-meta"><span>Demo post 1</span><time datetime="2026-12-31">December 31, 2026</time></span>
+                <span class="blog-title">A simple approach to debugging C++ loops</span>
+              </span>
+              <span class="blog-toggle" aria-hidden="true">+</span>
+            </summary>
+            <article class="blog-content">
+              <p><strong>Demo article 1:</strong> This is sample writing for preview purposes and will be replaced or removed later.</p>
+              <p>Loop bugs often look more complicated than they are. A useful first step is to write down the loop's starting value, stopping condition, and update expression. If the loop is meant to visit indices from zero through four, for example, it should begin at zero and stop when the index reaches five.</p>
+              <p>Next, test the smallest possible input. If a loop reads elements from a container, confirm that every index is valid and that the stopping condition never equals the container's size. Printing the index before each access can quickly reveal an off-by-one boundary or an unexpectedly skipped iteration.</p>
+              <p>It also helps to separate loop logic from the work performed inside the loop. Move the body into a short function or isolate the calculation with a small, fixed input. This makes it easier to tell whether the bug is in iteration, indexing, or the operation itself.</p>
+              <p>Finally, favor simple conditions and clear update expressions. Small C++ loops are easier to review, test, and maintain when they describe the intended range directly instead of relying on hidden state or unnecessary branches.</p>
+            </article>
+          </details>
+        </div>
+        <div class="blog-list">
+          <details class="blog-entry">
+            <summary>
+              <span>
+                <span class="blog-meta"><span>Demo post 2</span><time datetime="2026-12-31">December 31, 2026</time></span>
+                <span class="blog-title">A simple approach to debugging Python loops</span>
+              </span>
+              <span class="blog-toggle" aria-hidden="true">+</span>
+            </summary>
+            <article class="blog-content">
+              <p><strong>Demo article 2:</strong> This is sample writing for preview purposes and will be replaced or removed later.</p>
+              <p>Loop bugs often look more complicated than they are. A useful first step is to write down the loop's starting value, stopping condition, and update expression. If the loop is meant to visit indices from zero through four, for example, it should begin at zero and stop when the index reaches five.</p>
+              <p>Next, test the smallest possible input. If a loop reads elements from a container, confirm that every index is valid and that the stopping condition never equals the container's size. Printing the index before each access can quickly reveal an off-by-one boundary or an unexpectedly skipped iteration.</p>
+              <p>It also helps to separate loop logic from the work performed inside the loop. Move the body into a short function or isolate the calculation with a small, fixed input. This makes it easier to tell whether the bug is in iteration, indexing, or the operation itself.</p>
+              <p>Finally, favor simple conditions and clear update expressions. Small C++ loops are easier to review, test, and maintain when they describe the intended range directly instead of relying on hidden state or unnecessary branches.</p>
+            </article>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="wordmark" href="index.html" aria-label="Saurav Kumar, home">SKr<span>.</span></a>
+      <p>© <span id="current-year"></span> Saurav Kumar</p>
+      <a class="back-top" href="#main">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
