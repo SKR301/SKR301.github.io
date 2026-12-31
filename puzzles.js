@@ -1,32 +1,52 @@
 window.CPP_PUZZLES = [
-  {
-    id: 'semicolon',
-    description: 'This line is missing required punctuation.',
-    code: 'int total = 42\nstd::cout << total << "\\n";',
-    hint: 'C++ statements end with a semicolon.',
-    solutions: [
-      'int total = 42;\nstd::cout << total << "\\n";'
-    ]
-  },
-  {
-    id: 'loop',
-    description: 'This loop stops one iteration too early.',
-    code: 'int sum = 0;\nfor (int i = 1; i < 5; ++i) {\n  sum += i;\n}',
-    hint: 'The loop should include the value 5.',
-    solutions: [
-      'int sum = 0;\nfor (int i = 1; i <= 5; ++i) {\n  sum += i;\n}',
-      'int sum = 0;\nfor (int i = 1; i < 6; ++i) {\n  sum += i;\n}'
-    ]
-  },
-  {
-    id: 'initialization',
-    description: 'The return value may be uninitialized.',
-    code: 'int getLimit() {\n  int limit;\n  return limit;\n}',
-    hint: 'Give limit an initial value, or return a known value directly.',
-    solutions: [
-      'int getLimit() {\n  int limit = 100;\n  return limit;\n}',
-      'int getLimit() {\n  int limit = 0;\n  return limit;\n}',
-      'int getLimit() {\n  return 100;\n}'
-    ]
-  }
+  { id: 'semicolon', description: 'This line is missing required punctuation.', code: 'int total = 42\nstd::cout << total << "\\n";', hint: 'C++ statements end with a semicolon.', solutions: ['int total = 42;\nstd::cout << total << "\\n";'] },
+  { id: 'loop', description: 'This loop stops one iteration too early.', code: 'int sum = 0;\nfor (int i = 1; i < 5; ++i) {\n  sum += i;\n}', hint: 'The loop should include the value 5.', solutions: ['int sum = 0;\nfor (int i = 1; i <= 5; ++i) {\n  sum += i;\n}', 'int sum = 0;\nfor (int i = 1; i < 6; ++i) {\n  sum += i;\n}'] },
+  { id: 'integer-division', description: 'This division produces an integer result.', code: 'double result = 5 / 2;', hint: 'Make one number a decimal.', solutions: ['double result = 5.0 / 2;', 'double result = 5 / 2.0;'] },
+  { id: 'comparison', description: 'This if statement assigns a value instead of comparing.', code: 'if (score = 100) {\n  std::cout << "Perfect";\n}', hint: 'Use the equality operator.', solutions: ['if (score == 100) {\n  std::cout << "Perfect";\n}'] },
+  { id: 'array-index', description: 'This array index is outside the array.', code: 'int numbers[3] = {1, 2, 3};\nnumbers[3] = 4;', hint: 'The last valid index is two.', solutions: ['int numbers[3] = {1, 2, 3};\nnumbers[2] = 4;'] },
+  { id: 'vector-index', description: 'This vector access uses an invalid index.', code: 'std::vector<int> values{10, 20};\nstd::cout << values.at(2);', hint: 'Vector indices begin at zero.', solutions: ['std::vector<int> values{10, 20};\nstd::cout << values.at(1);'] },
+  { id: 'braces', description: 'The if statement needs braces around both lines.', code: 'if (ready)\n  std::cout << "Ready";\nstd::cout << "Now";', hint: 'Add braces around the statements that belong to the if.', solutions: ['if (ready) {\n  std::cout << "Ready";\n  std::cout << "Now";\n}'] },
+  { id: 'return', description: 'This function always forgets to return a value.', code: 'int getNumber() {\n}', hint: 'Return an integer value.', solutions: ['int getNumber() {\n  return 42;\n}'] },
+  { id: 'function-call', description: 'This function call is missing parentheses.', code: 'int result = square;', hint: 'Call square using an argument.', solutions: ['int result = square(5);'] },
+  { id: 'pointer', description: 'This pointer needs to point to a value.', code: 'int* number;\nstd::cout << *number;', hint: 'Initialize the pointer.', solutions: ['int value = 10;\nint* number = &value;\nstd::cout << *number;'] },
+  { id: 'increment', description: 'This loop never advances.', code: 'for (int i = 0; i < 10;) {\n  std::cout << i;\n}', hint: 'Increment i inside the loop.', solutions: ['for (int i = 0; i < 10; ++i) {\n  std::cout << i;\n}'] },
+  { id: 'decrement', description: 'This loop should count downward.', code: 'for (int i = 5; i > 0; ++i) {\n  std::cout << i;\n}', hint: 'Decrease i on each pass.', solutions: ['for (int i = 5; i > 0; --i) {\n  std::cout << i;\n}'] },
+  { id: 'string-compare', description: 'This string comparison uses the wrong operator.', code: 'if (name = "Saurav") {\n  std::cout << "Found";\n}', hint: 'Compare strings with ==.', solutions: ['if (name == "Saurav") {\n  std::cout << "Found";\n}'] },
+  { id: 'boolean', description: 'This boolean value has a typo.', code: 'bool isReady = ture;', hint: 'C++ booleans use true and false.', solutions: ['bool isReady = true;'] },
+  { id: 'include-iostream', description: 'std::cout is used without an include.', code: 'std::cout << "Hello";', hint: 'Include the input/output stream header.', solutions: ['#include <iostream>\nstd::cout << "Hello";'] },
+  { id: 'include-vector', description: 'std::vector is used without an include.', code: 'std::vector<int> numbers;', hint: 'Include the vector header.', solutions: ['#include <vector>\nstd::vector<int> numbers;'] },
+  { id: 'include-string', description: 'std::string is used without an include.', code: 'std::string name = "Saurav";', hint: 'Include the string header.', solutions: ['#include <string>\nstd::string name = "Saurav";'] },
+  { id: 'while', description: 'This while loop starts with the wrong value.', code: 'int i = 1;\nwhile (i < 5) {\n  std::cout << i;\n}', hint: 'Initialize i to zero.', solutions: ['int i = 0;\nwhile (i < 5) {\n  std::cout << i;\n}'] },
+  { id: 'break', description: 'This switch case is missing a break.', code: 'switch (choice) {\ncase 1:\n  std::cout << "One";\ncase 2:\n  std::cout << "Two";\n}', hint: 'Stop execution after case 1.', solutions: ['switch (choice) {\ncase 1:\n  std::cout << "One";\n  break;\ncase 2:\n  std::cout << "Two";\n}'] },
+  { id: 'else', description: 'This else clause has the wrong brace position.', code: 'if (value > 0) {\n  std::cout << "Positive";\n}\nelse\n{', hint: 'Complete the else block.', solutions: ['if (value > 0) {\n  std::cout << "Positive";\n} else {\n  std::cout << "Not positive";\n}'] },
+  { id: 'const', description: 'This string should not be modified.', code: 'std::string name = "Saurav";', hint: 'Add the const keyword.', solutions: ['const std::string name = "Saurav";'] },
+  { id: 'reference', description: 'This function parameter unnecessarily copies a string.', code: 'void printName(std::string name);', hint: 'Pass the string by constant reference.', solutions: ['void printName(const std::string& name);'] },
+  { id: 'size', description: 'This loop uses a size that is too large.', code: 'for (int i = 0; i <= values.size(); ++i) {\n  std::cout << values[i];\n}', hint: 'The loop must stop before size.', solutions: ['for (int i = 0; i < values.size(); ++i) {\n  std::cout << values[i];\n}'] },
+  { id: 'range-loop', description: 'This range loop has the wrong syntax.', code: 'for (int value in values) {\n  std::cout << value;\n}', hint: 'Use a colon instead of in.', solutions: ['for (int value : values) {\n  std::cout << value;\n}'] },
+  { id: 'range-loop-reference', description: 'This range loop unnecessarily copies every string.', code: 'for (std::string name : names) {\n  std::cout << name;\n}', hint: 'Use a const reference.', solutions: ['for (const std::string& name : names) {\n  std::cout << name;\n}'] },
+  { id: 'push-back', description: 'This vector value is added using the wrong method.', code: 'values.add(10);', hint: 'Vector uses push_back.', solutions: ['values.push_back(10);'] },
+  { id: 'pop-back', description: 'This code should remove the final vector element.', code: 'values.removeLast();', hint: 'Vector uses pop_back.', solutions: ['values.pop_back();'] },
+  { id: 'empty-vector', description: 'This vector should be empty.', code: 'std::vector<int> values{0};', hint: 'Construct the vector with no initial elements.', solutions: ['std::vector<int> values;'] },
+  { id: 'null-pointer', description: 'This pointer is not initialized safely.', code: 'int* ptr;', hint: 'Initialize the pointer to nullptr.', solutions: ['int* ptr = nullptr;'] },
+  { id: 'dereference', description: 'This pointer value is not dereferenced.', code: 'int* ptr = &value;\nstd::cout << ptr;', hint: 'Use * to read the pointed value.', solutions: ['int* ptr = &value;\nstd::cout << *ptr;'] },
+  { id: 'address', description: 'This pointer is not given an address.', code: 'int* ptr = value;', hint: 'Take the address of value.', solutions: ['int* ptr = &value;'] },
+  { id: 'char', description: 'This character is written as a string.', code: 'char letter = "A";', hint: 'Characters use single quotes.', solutions: ["char letter = 'A';"] },
+  { id: 'string', description: 'This string is written without quotes.', code: 'std::string name = Saurav;', hint: 'Strings use double quotes.', solutions: ['std::string name = "Saurav";'] },
+  { id: 'newline', description: 'This output line is missing punctuation.', code: 'std::cout << "Hello\\n"', hint: 'Add a semicolon at the end.', solutions: ['std::cout << "Hello\\n";'] },
+  { id: 'main', description: 'This program is missing a main function.', code: 'std::cout << "Hello";', hint: 'Put the statement inside int main.', solutions: ['int main() {\n  std::cout << "Hello";\n  return 0;\n}'] },
+  { id: 'main-return', description: 'The main function is missing its return value.', code: 'int main() {\n  std::cout << "Done";\n}', hint: 'Return zero when the program succeeds.', solutions: ['int main() {\n  std::cout << "Done";\n  return 0;\n}'] },
+  { id: 'namespace', description: 'This qualified name uses the wrong namespace.', code: 'cout << "Hello";', hint: 'cout belongs to the std namespace.', solutions: ['std::cout << "Hello";'] },
+  { id: 'namespace-import', description: 'This qualified name can be simplified.', code: 'std::string name = "Saurav";', hint: 'Import std if desired.', solutions: ['using namespace std;\nstring name = "Saurav";'] },
+  { id: 'size-type', description: 'A loop index should not be negative.', code: 'int i = 0;', hint: 'Declare i as a non-negative size type.', solutions: ['std::size_t i = 0;'] },
+  { id: 'float', description: 'This decimal is stored as an integer.', code: 'int price = 12.50;', hint: 'Use a floating-point type.', solutions: ['double price = 12.50;', 'float price = 12.50;'] },
+  { id: 'divide-zero', description: 'This expression divides by zero.', code: 'int result = 10 / 0;', hint: 'Divide by a nonzero value.', solutions: ['int result = 10 / 2;'] },
+  { id: 'remainder-even', description: 'This code tests the wrong remainder for even numbers.', code: 'if (number % 2 == 1) {\n  std::cout << "Even";\n}', hint: 'Even numbers have a remainder of zero.', solutions: ['if (number % 2 == 0) {\n  std::cout << "Even";\n}'] },
+  { id: 'greater', description: 'This condition uses the wrong comparison.', code: 'if (age < 18) {\n  std::cout << "Adult";\n}', hint: 'Adults are 18 or older.', solutions: ['if (age >= 18) {\n  std::cout << "Adult";\n}'] },
+  { id: 'logic-and', description: 'This condition should require both values.', code: 'if (hasName || hasEmail) {\n  std::cout << "Complete";\n}', hint: 'Use logical AND.', solutions: ['if (hasName && hasEmail) {\n  std::cout << "Complete";\n}'] },
+  { id: 'logic-not', description: 'This condition should run when the value is false.', code: 'if (ready) {\n  std::cout << "Waiting";\n}', hint: 'Negate ready.', solutions: ['if (!ready) {\n  std::cout << "Waiting";\n}'] },
+  { id: 'compound-assignment', description: 'This value should increase by five.', code: 'total = total + 5;', hint: 'Use the += operator.', solutions: ['total += 5;'] },
+  { id: 'post-increment', description: 'This loop counter is not being incremented.', code: 'for (int i = 0; i < 5;) {\n  std::cout << i;\n}', hint: 'Increment i after each iteration.', solutions: ['for (int i = 0; i < 5; i++) {\n  std::cout << i;\n}', 'for (int i = 0; i < 5; ++i) {\n  std::cout << i;\n}'] },
+  { id: 'ternary', description: 'This ternary expression is incomplete.', code: 'std::string label = score >= 50 ? "Pass";', hint: 'Provide a value for the false branch.', solutions: ['std::string label = score >= 50 ? "Pass" : "Fail";'] },
+  { id: 'empty-string', description: 'This string contains a space instead of being empty.', code: 'std::string name = " ";', hint: 'An empty string has no characters.', solutions: ['std::string name = "";'] },
+  { id: 'initialization', description: 'This integer has no initial value.', code: 'int total;', hint: 'Give the integer an initial value.', solutions: ['int total = 0;', 'int total = 1;'] }
 ];
