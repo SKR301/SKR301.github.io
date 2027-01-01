@@ -40,18 +40,20 @@ Create a professional portfolio that helps recruiters understand the owner's C++
 ### [IN PROGRESS]
 
 ### [PENDING]
-1. [#2 Show selected GitHub repositories on the home page](https://github.com/SKR301/SKR301.github.io/issues/2)
 
 ### [COMPLETED]
-1. [#3 Add a separate Blogs page with expandable entries](https://github.com/SKR301/SKR301.github.io/issues/3) — implemented `blogs.html` with an accessible demo details entry and responsive shared site styling.
-2. [#5 Add a Work with me navigation link and placeholder page](https://github.com/SKR301/SKR301.github.io/issues/5) — implemented `work-with-me.html` with project-idea copy and a prefilled Gmail inquiry action.
-3. [#4 Add a desktop C++ fix-the-bug puzzle](https://github.com/SKR301/SKR301.github.io/issues/4) — implemented a desktop-only, locally validated puzzle set.
-4. [#7 Show work achievements as a carousel](https://github.com/SKR301/SKR301.github.io/issues/7) — implemented three compact achievement cards under each Cadence and Accenture experience row using native horizontal scrolling and snap behavior.
-5. [#8 Replace puzzle with my github logo and make it slowly rotating in air](https://github.com/SKR301/SKR301.github.io/issues/8) — replaced the desktop puzzle with a circular, gently floating link using `assets/Logo.png`; the image is hidden on mobile and its motion stops for reduced-motion preferences.
+1. [#9 Show projects on the home page](https://github.com/SKR301/SKR301.github.io/issues/9) — replaced the Projects placeholder with approved, compact repository rows for DesireCompass, Adaptive-Huffman-Coding, pyc-to-num, and grapy. Project titles link to GitHub; technology labels appear below titles; DesireCompass includes a live website link; descriptions and links remain concise and accurate.
+2. [#3 Add a separate Blogs page with expandable entries](https://github.com/SKR301/SKR301.github.io/issues/3) — implemented `blogs.html` with an accessible demo details entry and responsive shared site styling.
+3. [#5 Add a Work with me navigation link and placeholder page](https://github.com/SKR301/SKR301.github.io/issues/5) — implemented `work-with-me.html` with project-idea copy and a prefilled Gmail inquiry action.
+4. [#4 Add a desktop C++ fix-the-bug puzzle](https://github.com/SKR301/SKR301.github.io/issues/4) — implemented a desktop-only, locally validated puzzle set.
+5. [#7 Show work achievements as a carousel](https://github.com/SKR301/SKR301.github.io/issues/7) — implemented three compact achievement cards under each Cadence and Accenture experience row using native horizontal scrolling and snap behavior.
+6. [#8 Replace puzzle with my github logo and make it slowly rotating in air](https://github.com/SKR301/SKR301.github.io/issues/8) — replaced the desktop puzzle with a circular, gently floating link using `assets/Logo.png`; the image is hidden on mobile and its motion stops for reduced-motion preferences.
 
 ### [DEFERRED]
+- [#10 Add tiny demo videos to the project showcase](https://github.com/SKR301/SKR301.github.io/issues/10) — future enhancement for compact, accessible project previews.
+- [#11 Create dedicated pages for selected projects](https://github.com/SKR301/SKR301.github.io/issues/11) — future project detail pages for the website portfolio.
 - [#1 Add an interactable pet](https://github.com/SKR301/SKR301.github.io/issues/1) — future idea; do not implement now.
-- Detailed pages for selected projects, a proper C++ IDE/compiler, and full Services content are future work. Decide rates and contract details only with the owner's approval.
+- Detailed project pages, a proper C++ IDE/compiler, and full Services content are future work. Decide rates and contract details only with the owner's approval.
 
 ### [ISSUE REVIEW]
 - The request to inspect the website repository's existing issues was completed; the existing pet issue was noted. Do not inspect other repositories' issue sections or add an issue feed to the site unless the user asks.
