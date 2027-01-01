@@ -16,7 +16,7 @@ Create a professional portfolio that helps recruiters understand the owner's C++
 - Keep the Home page focused on the introduction and skills, experience, selected projects, résumé, and contact; avoid a redundant standalone biography section.
 - Add a separate Blogs page with entries sorted newest first. Each entry expands inline in a collapsible list. The owner may publish any kind of writing; do not invent or seed posts.
 - Add a modest Work with me placeholder page with a brief coming-soon message and the existing Gmail link. A fuller freelance-services description may be added later. Rates, availability, and contract details are undecided and must not be published without approval.
-- Add a desktop-only C++ bug-fix puzzle beside the introduction. Use a simple text editor and check intended fixes locally in the browser, allowing harmless formatting changes. Incorrect answers remain editable and provide a hint; visitors can skip. After a correct answer, select a random puzzle without repeating until the pool is exhausted. Hide the puzzle on narrow/mobile layouts.
+- Add the existing `assets/Logo.png` as a circular link to the owner's GitHub profile beside the Home introduction on desktop. Gently float it, hide it on narrow/mobile layouts, and stop its motion for visitors who prefer reduced motion. The C++ puzzle has been removed.
 
 
 ## [CODING STANDARDS]
@@ -27,12 +27,12 @@ Create a professional portfolio that helps recruiters understand the owner's C++
 ## [ACCEPTANCE CRITERIA]
 - Recruiters can quickly understand the owner's C++ focus, experience, and skills; the general public can also explore writing and work.
 - Home, Blogs, and Work with me are easy to find in the main navigation.
-- The portfolio and blog are readable on desktop and mobile; the puzzle appears only at desktop widths.
+- The portfolio and blog are readable on desktop and mobile; the circular GitHub profile logo appears beside the Home introduction only at desktop widths.
 - The résumé is downloadable, and the contact links are visible.
 - Selected repository links use owner-approved projects and descriptions.
 - Blog entries are newest first and can be expanded and collapsed inline.
 - The Work with me placeholder gives visitors a clear email path without publishing undecided rates or terms.
-- Puzzle submissions are checked locally and do not invoke a compiler or send visitor code elsewhere.
+- The Home page's animated logo links to the owner's GitHub profile and respects reduced-motion preferences.
 - Career claims use only user-provided or user-approved details.
 
 
@@ -47,6 +47,7 @@ Create a professional portfolio that helps recruiters understand the owner's C++
 2. [#5 Add a Work with me navigation link and placeholder page](https://github.com/SKR301/SKR301.github.io/issues/5) — implemented `work-with-me.html` with project-idea copy and a prefilled Gmail inquiry action.
 3. [#4 Add a desktop C++ fix-the-bug puzzle](https://github.com/SKR301/SKR301.github.io/issues/4) — implemented a desktop-only, locally validated puzzle set.
 4. [#7 Show work achievements as a carousel](https://github.com/SKR301/SKR301.github.io/issues/7) — implemented three compact achievement cards under each Cadence and Accenture experience row using native horizontal scrolling and snap behavior.
+5. [#8 Replace puzzle with my github logo and make it slowly rotating in air](https://github.com/SKR301/SKR301.github.io/issues/8) — replaced the desktop puzzle with a circular, gently floating link using `assets/Logo.png`; the image is hidden on mobile and its motion stops for reduced-motion preferences.
 
 ### [DEFERRED]
 - [#1 Add an interactable pet](https://github.com/SKR301/SKR301.github.io/issues/1) — future idea; do not implement now.

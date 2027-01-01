@@ -10,7 +10,6 @@
 ## [CODING STANDARD]
 - Use plain HTML, CSS, and JavaScript. Do not add a framework or backend unless the user asks.
 - Use only career facts and project details the user has provided or explicitly approved; do not invent achievements or metrics.
-- Keep the C++ puzzle self-contained in the browser. Do not send visitor code to a service or add a compiler/IDE unless the user approves that future scope.
 - Keep interactive controls keyboard-accessible and respect reduced-motion preferences.
 
 
@@ -26,8 +25,8 @@
 - Change it only when the user approves a plan change.
 - The primary audience is recruiters; the site should also feel approachable to the general public.
 - Use `Home`, `Blogs`, and `Work with me` as the main navigation destinations. Keep the portfolio on Home, Blogs on its own page, and the current Work with me destination as a modest placeholder.
-- The C++ puzzle belongs beside the introduction on desktop and stays hidden on narrow/mobile layouts.
-- Keep the roaming pet, detailed project pages, and a proper puzzle IDE/compiler as future work unless the user brings them into scope.
+- Use the existing `assets/Logo.png` as a circular, gently floating link to the GitHub profile beside the Home introduction on desktop; hide it on narrow/mobile layouts and stop its motion for reduced-motion preferences. The C++ puzzle has been removed.
+- Keep the roaming pet, detailed project pages, and a proper puzzle IDE/compiler as future work unless the user brings them into scope. The previous browser puzzle has been removed.
 
 
 ## [WORKFLOW]
